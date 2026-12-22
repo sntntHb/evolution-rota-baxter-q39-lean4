@@ -1,6 +1,6 @@
 # Non-Graphicality and Classification of Rota--Baxter Operators on Perfect Evolution Algebras
 
-[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![unsolved-science](https://img.shields.io/badge/unsolved--science-FORM--20857-purple)](https://github.com/Okidoki9903/unsolved-science)
+[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![unsolved-science PR #5017](https://img.shields.io/badge/unsolved--science-PR%20%235017-brightgreen.svg)](https://github.com/Okidoki9903/unsolved-science/pull/5017)
 
 This package formally resolves **Question 39 Part 1** (`q:rb`) of:
 
