@@ -1,0 +1,27 @@
+{
+  "title": "Formal Resolution of Question 39 Part 1 (arXiv:2610.22248): Non-Graphicality and Classification of Rota–Baxter Operators on Perfect Evolution Algebras",
+  "description": "<p>This work resolves Part 1 of Question 39 (<em>Rota–Baxter operators</em>) from I. Kaygorodov, C. Martín González, and A. Viruel, <em>Evolution algebras: a survey of results and a list of open problems</em> (arXiv:2610.22248, 2026), asking to classify Rota–Baxter operators of arbitrary weight λ on perfect evolution algebras in terms of the graph and describe their variety RB(λ, <em>A</em>). (Part 2, on local/2-local derivations and local automorphisms, remains open.)</p><p>We prove that unlike automorphisms and derivations, RB(λ, <em>A</em>) is not determined by the directed graph Γ(<em>A</em>) for any weight λ ∈ <em>K</em>. Over char <em>K</em> ≠ 2, we give a spectral characterization of rank-1 weight-0 operators (all with <em>R</em>² = 0) and classify RB(λ, <em>A</em>(<em>a</em>, <em>b</em>)) for symmetric <em>K</em>₂° algebras: for γ = (<em>a</em> − <em>b</em>)(<em>a</em> + <em>b</em>)⁻¹ ∉ {0, ±1}, RB(0) is an affine line 𝔸¹ if 2γ = 1 and {0} otherwise, while for λ ≠ 0 we get |RB(λ)| = 2 when 2γ = 1 and |RB(λ)| = 8 whenever 2γ − 1 is a nonzero square. Hence for char <em>K</em> ∉ {2, 3, 5}, the 2-dimensional absolutely simple algebras <em>A</em>(3, 1) and <em>A</em>(3, −2) share the graph <em>K</em>₂° yet have non-isomorphic RB(λ) for every λ, and direct sums with <em>K</em>^(<em>n</em>−2) lift weight-0 non-graphicality to all <em>n</em> ≥ 2. Finally, for permutation-graph perfect algebras, RB(0, <em>A</em>) = {0} whenever 2^<em>L</em> ≠ 1 for every cycle length <em>L</em>, which is sharp via diag(1, 2) on the 2-cycle over 𝔽₃.</p><p>All theorems are proved in <code>EvolutionRotaBaxter.lean</code> (3,097 lines), a standalone zero-import <code>Init</code>-only Lean 4 (v4.36.0) file using only standard axioms, paired with a stdlib-only Python verifier (<code>verify_all.py</code>). Repository: https://github.com/sntntHb/evolution-rota-baxter-q39-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "evolution algebras",
+    "Rota-Baxter operators",
+    "algebraic varieties",
+    "directed graphs",
+    "non-associative algebras"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2610.22248",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}

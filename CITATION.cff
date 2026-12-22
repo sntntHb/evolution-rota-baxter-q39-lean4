@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Formal Resolution of Question 39 Part 1 (arXiv:2610.22248): Non-Graphicality and Classification of Rota–Baxter Operators on Perfect Evolution Algebras"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/evolution-rota-baxter-q39-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-23"
+doi: "10.5281/zenodo.25542768"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25542768"
+    description: "Zenodo archive for v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25542767"
+    description: "Zenodo concept DOI (all versions)"

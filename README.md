@@ -1,6 +1,6 @@
 # Non-Graphicality and Classification of Rota--Baxter Operators on Perfect Evolution Algebras
 
-[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![unsolved-science PR #5017](https://img.shields.io/badge/unsolved--science-PR%20%235017-brightgreen.svg)](https://github.com/Okidoki9903/unsolved-science/pull/5017)
+[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![unsolved-science PR #5017](https://img.shields.io/badge/unsolved--science-PR%20%235017-brightgreen.svg)](https://github.com/Okidoki9903/unsolved-science/pull/5017) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25542768.svg)](https://doi.org/10.5281/zenodo.25542768)
 
 This package formally resolves **Question 39 Part 1** (`q:rb`) of:
 
@@ -49,3 +49,9 @@ Expected final line: `ALL CHECKS PASSED`.
 - `lean-toolchain`: Toolchain pin (`leanprover/lean4:v4.36.0`).
 - `verify_all.py`: Independent exact rational / finite-field verification, hygiene audit, and Lean 4 build/axiom check.
 - `REPORT.md`: Detailed technical report of theorems, proofs, and verification summary.
+
+## Citation
+
+- **Version DOI (`v1.0.0`):** [10.5281/zenodo.25542768](https://doi.org/10.5281/zenodo.25542768)
+- **Concept DOI (all versions):** [10.5281/zenodo.25542767](https://doi.org/10.5281/zenodo.25542767)
+- **Zenodo Record:** https://zenodo.org/record/25542768
